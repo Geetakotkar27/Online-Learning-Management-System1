@@ -1,23 +1,28 @@
+## Project Objectives
 
-# Online Learning Management System
+- To provide online learning facilities.
+- To connect students and instructors.
+- To manage online courses.
+- To provide learning materials.
 
-## Project Description
-An online platform designed for students and instructors to manage online learning activities.
+## Agile Methodology
 
-## Objectives
-- Provide online courses to students.
-- Allow instructors to create courses.
-- Enable students to enrol in courses.
-- Provide learning materials.
+This project follows Agile methodology.
 
-## Technologies Used
-- Python
-- GitHub
+## Project Modules
 
-## Features
-1. Add Course
-2. View Courses
-3. Exit
+1. User Registration
+2. User Login
+3. Course Management
+4. Course Enrolment
+5. Learning Materials
+
+## Development Duration
+
+4 Weeks (2 Sprints)
 
 ## Conclusion
-This project helps students and instructors manage basic online learning activities.
+
+The Online Learning Management System
+provides a simple platform for students
+and instructors to manage online learning.
