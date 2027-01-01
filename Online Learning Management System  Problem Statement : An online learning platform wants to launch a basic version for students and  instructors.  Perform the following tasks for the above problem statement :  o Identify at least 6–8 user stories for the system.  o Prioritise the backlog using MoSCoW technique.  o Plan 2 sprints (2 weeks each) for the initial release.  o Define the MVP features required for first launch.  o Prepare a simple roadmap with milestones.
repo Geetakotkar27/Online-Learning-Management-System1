@@ -1,0 +1,22 @@
+
+# User Stories - Online Learning Management System
+
+## 1. Student User Stories
+
+1. As a student, I want to register an account so that I can access the learning platform.
+
+2. As a student, I want to login so that I can access my dashboard.
+
+3. As a student, I want to view available courses so that I can select a course.
+
+4. As a student, I want to enrol in courses so that I can start learning.
+
+5. As a student, I want to access learning materials so that I can study online.
+
+## 2. Instructor User Stories
+
+6. As an instructor, I want to create courses so that I can teach students.
+
+7. As an instructor, I want to upload learning materials so that students can access them.
+
+8. As an instructor, I want to manage my courses so that I can update course information.
